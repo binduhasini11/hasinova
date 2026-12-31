@@ -2,165 +2,391 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Why you should hehehe more in life</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
 <style>
-  body {
+
+/* ===== BASE ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
     margin: 0;
     padding: 0;
-    font-family: "Inter", sans-serif;
+    font-family: 'Poppins', sans-serif;
+    color: #292724;
 
     background:
-      linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px),
-      linear-gradient(135deg, #f5f3ee, #dce8e1);
-    background-size: 28px 28px, 28px 28px, cover;
+        linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px),
+        linear-gradient(135deg, #f8f3ee, #f2ebe3, #f7f1ef);
 
-    color: #000;
+    background-size: 40px 40px, 40px 40px, cover;
+    background-attachment: fixed;
+
     overflow-x: hidden;
-  }
+}
 
-  /* 🌿 floating particles */
-  .particle {
+
+/* ===== FLOATING PARTICLES ===== */
+
+.particle {
     position: fixed;
     border-radius: 50%;
     opacity: 0.25;
     pointer-events: none;
-    animation: float 12s infinite ease-in-out;
-  }
+    z-index: 0;
+    animation: float 14s infinite ease-in-out;
+}
 
-  @keyframes float {
-    0% { transform: translateY(0px) translateX(0px); }
-    50% { transform: translateY(-40px) translateX(20px); }
-    100% { transform: translateY(0px) translateX(0px); }
-  }
+@keyframes float {
+    0% {
+        transform: translate(0, 0);
+    }
 
-  .container {
-    max-width: 800px;
+    50% {
+        transform: translate(20px, -35px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+}
+
+
+/* ===== PAGE CONTAINER ===== */
+
+.container {
+    max-width: 850px;
     margin: auto;
-    padding: 80px 20px;
+    padding: 85px 25px 100px;
     position: relative;
     z-index: 2;
-  }
 
-  /* 🌿 playful curved title */
-  h1 {
-    font-family: "Fredoka", sans-serif;
-    font-size: 2.8rem;
+    animation: appear 1.1s ease-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===== TITLE ===== */
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 600;
     text-align: center;
-    margin-bottom: 50px;
-    color: #2f5d50;
+    line-height: 1.35;
 
-    transform: rotate(-1deg);
-    letter-spacing: 1px;
-  }
+    margin: 0 auto 55px;
+    max-width: 750px;
 
-  h1 span:nth-child(odd) {
+    color: #292724;
+    letter-spacing: -0.8px;
+}
+
+h1 span {
     display: inline-block;
-    transform: translateY(-4px);
-  }
+}
 
-  h1 span:nth-child(even) {
-    display: inline-block;
-    transform: translateY(4px);
-  }
+h1 span:nth-child(4) {
+    color: #b59b82;
+    font-style: italic;
+}
 
-  /* 🫧 poem box with stronger shadow */
-  .poem-box {
-    background: #f2f2f2;
-    border-radius: 20px;
-    padding: 40px 30px;
+
+/* ===== MAIN JOURNAL CARD ===== */
+
+.poem-box {
+    position: relative;
+
+    background: rgba(255, 255, 255, 0.68);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(181, 155, 130, 0.22);
+    border-radius: 22px;
+
+    padding: 55px 65px;
+
     box-shadow:
-      0 12px 35px rgba(0,0,0,0.12),
-      0 4px 10px rgba(0,0,0,0.06);
-  }
+        0 20px 55px rgba(80, 65, 48, 0.07),
+        0 4px 15px rgba(80, 65, 48, 0.035);
 
-  p {
-    font-size: 1.15rem;
+    overflow: hidden;
+}
+
+
+/* Decorative corner detail */
+
+.poem-box::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #b59b82,
+        #e5d5c5,
+        transparent
+    );
+}
+
+
+/* ===== PARAGRAPHS ===== */
+
+p {
+    font-size: 1.04rem;
+    font-weight: 300;
+    line-height: 2.15;
+
+    color: #514c46;
+
+    margin: 0 0 34px;
+    letter-spacing: 0.05px;
+}
+
+
+/* Opening paragraph */
+
+.poem-box p:first-of-type {
+    color: #38332e;
+}
+
+
+/* ===== HIGHLIGHTS ===== */
+
+.highlight {
+    color: #8f7258;
+
+    background: linear-gradient(
+        180deg,
+        transparent 55%,
+        #eee2d5 55%
+    );
+
+    padding: 2px 5px;
+    font-weight: 500;
+}
+
+
+/* ===== DIVIDER ===== */
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 16px;
+
+    margin: 45px 0 5px;
+
+    color: #b59b82;
+    font-size: 1rem;
+    letter-spacing: 4px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+
+    height: 1px;
+    flex: 1;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(181, 155, 130, 0.55)
+    );
+}
+
+.divider::after {
+    background: linear-gradient(
+        90deg,
+        rgba(181, 155, 130, 0.55),
+        transparent
+    );
+}
+
+
+/* ===== ENDING SECTION ===== */
+
+.ending {
+    margin-top: 48px !important;
+
+    padding: 25px 28px;
+
+    background: rgba(238, 226, 213, 0.42);
+
+    border-left: 3px solid #b59b82;
+    border-radius: 0 12px 12px 0;
+
+    color: #51463b !important;
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: 1.13rem;
+    font-weight: 500;
+
     line-height: 2;
-    margin-bottom: 35px;
-    color: #000; /* ⚫ force uniform black */
-  }
+}
 
-  .divider {
-    text-align: center;
-    font-size: 1.2rem;
-    margin: 30px 0 40px;
-    color: #e48c7d;
-    letter-spacing: 2px;
-  }
 
-  .highlight {
-    background: #ffdcd2;
-    padding: 2px 6px;
-    border-radius: 6px;
-  }
+/* ===== RESPONSIVE ===== */
 
-  .ending {
-    margin-top: 40px;
-    font-size: 1.2rem;
-    color: #000;
-  }
+@media (max-width: 650px) {
+
+    .container {
+        padding: 55px 16px 70px;
+    }
+
+    h1 {
+        font-size: 2.15rem;
+        margin-bottom: 35px;
+    }
+
+    .poem-box {
+        padding: 35px 24px;
+        border-radius: 17px;
+    }
+
+    p {
+        font-size: 0.96rem;
+        line-height: 2;
+        margin-bottom: 28px;
+    }
+
+    .ending {
+        padding: 20px;
+        font-size: 1.05rem;
+    }
+
+    .divider {
+        margin-top: 35px;
+        gap: 10px;
+    }
+}
+
+
+/* ===== ACCESSIBILITY ===== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+    }
+}
 
 </style>
 </head>
 
 <body>
 
-<!-- 🌿 particles -->
+<!-- FLOATING PARTICLES -->
+
 <script>
-  for (let i = 0; i < 18; i++) {
+for (let i = 0; i < 16; i++) {
+
     const p = document.createElement("div");
     p.classList.add("particle");
 
     const size = Math.random() * 8 + 4;
+
     p.style.width = size + "px";
     p.style.height = size + "px";
 
-    p.style.background = Math.random() > 0.5 ? "#eecfc6" : "#b7d9c6";
+    p.style.background =
+        Math.random() > 0.5 ? "#e5d5c5" : "#d8c9b9";
 
     p.style.top = Math.random() * 100 + "vh";
     p.style.left = Math.random() * 100 + "vw";
 
-    p.style.animationDuration = (8 + Math.random() * 10) + "s";
+    p.style.animationDuration =
+        (10 + Math.random() * 12) + "s";
 
     document.body.appendChild(p);
-  }
+}
 </script>
+
+
+<!-- MAIN CONTENT -->
 
 <div class="container">
 
-  <h1>
-    <span>Why</span> <span>you</span> <span>should</span> <span>hehehe</span> <span>more</span> <span>in</span> <span>life</span>
-  </h1>
+    <h1>
+        <span>Why</span>
+        <span>you</span>
+        <span>should</span>
+        <span>hehehe</span>
+        <span>more</span>
+        <span>in</span>
+        <span>life</span>
+    </h1>
 
-  <div class="poem-box">
 
-    <p>
-      You don’t always have to be composed, curated, or quietly impressive. Sometimes life isn’t asking for your “best version”; it just wants you, <span class="highlight">unfiltered</span> … and a little unhinged :)
-    </p>
+    <div class="poem-box">
 
-    
+        <p>
+            You don’t always have to be composed, curated, or quietly impressive.
+            Sometimes life isn’t asking for your “best version”; it just wants you,
+            <span class="highlight">unfiltered</span> … and a little unhinged :)
+        </p>
 
-    <p>
-      We wear so many versions of ourselves like layers, like armor, like performance reviews waiting to happen… but not every moment is an audition. Some are just… pauses. Soft glitches in the system where you’re allowed to drop everything.. the act, the expectations, the need to make sense…
-    </p>
 
-    
+        <p>
+            We wear so many versions of ourselves like layers, like armor, like
+            performance reviews waiting to happen… but not every moment is an
+            audition. Some are just… pauses. Soft glitches in the system where
+            you’re allowed to drop everything.. the act, the expectations, the
+            need to make sense…
+        </p>
 
-    <p>
-      Because weirdly enough, it’s never the big, polished highlights that stay. It’s the messy laughter that makes no sense later. It’s the random joy that had no reason to exist. It’s the tiny moments that slip through all your defenses and remind you that you’re not here to perform life, you’re here to feel it.
-    </p>
 
-    
+        <p>
+            Because weirdly enough, it’s never the big, polished highlights
+            that stay. It’s the messy laughter that makes no sense later.
+            It’s the random joy that had no reason to exist. It’s the tiny
+            moments that slip through all your defenses and remind you that
+            you’re not here to perform life, you’re here to feel it.
+        </p>
 
-    <p class="ending">
-      So yeah, maybe take life a little less seriously… not because it doesn’t matter, but because you do… beyond the roles, beyond the mask, beyond whatever you think you’re supposed to be.
-    </p>
-<div class="divider">🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿🌿</div>
-  </div>
+
+        <p class="ending">
+            So yeah, maybe take life a little less seriously… not because
+            it doesn’t matter, but because you do… beyond the roles, beyond
+            the mask, beyond whatever you think you’re supposed to be.
+        </p>
+
+
+        <div class="divider">
+            ✧ &nbsp; ✧ &nbsp; ✧
+        </div>
+
+    </div>
 
 </div>
 
