@@ -1,96 +1,388 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why You Should Hehehe More in Life | Hasinova</title>
 
-\<html lang="en">
-\<head>
-&#x20; \<meta charset="UTF-8">
-&#x20; \<meta name="viewport" content="width=device-width, initial-scale=1.0">
-&#x20; \<title>Why You Should Hehehe More in Life | Hasinova\</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
 
-&#x20; \<link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-&#x20; \<link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">   \<link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>   \<link href="[https://fonts.googleapis.com/css2?family=Fredoka\:wght@400;500;600&family=Inter\:wght@400;500;600&display=swap](https://fonts.googleapis.com/css2?family=Fredoka\:wght@400;500;600\&family=Inter\:wght@400;500;600\&display=swap)" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            background-color: #f8f3ee;
+            background-image:
+                linear-gradient(rgba(181, 155, 130, 0.045) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(181, 155, 130, 0.045) 1px, transparent 1px);
+            background-size: 28px 28px;
+            overflow-x: hidden;
+        }
 
-&#x20; \<style>     /\* PAGE BACKGROUND \*/     body {       font-family: 'Inter', sans-serif;       color: #333;       background-color: #f8f3ee;       background-image:         linear-gradient(rgba(181, 155, 130, 0.045) 1px, transparent 1px),         linear-gradient(90deg, rgba(181, 155, 130, 0.045) 1px, transparent 1px);       background-size: 28px 28px;       overflow-x: hidden;     }      /\* HASINOVA HEADER \*/     .site-header {       position: sticky;       top: 12px;       z-index: 1000;       width: calc(100% - 32px);       margin: 12px auto 0;       padding: 24px 48px;       display: flex;       align-items: center;       justify-content: space-between;       background: rgba(255, 255, 255, 0.88);       backdrop-filter: blur(16px);       -webkit-backdrop-filter: blur(16px);       border-radius: 22px;       box-shadow: 0 8px 30px rgba(50, 40, 30, 0.07);     }      .site-logo {       font-family: 'Times New Roman', serif;       font-size: 2.6rem;       letter-spacing: 2px;       color: #211e1c;       text-decoration: none;     }      .site-nav {       display: flex;       align-items: center;       gap: 42px;     }      .site-nav a {       font-family: 'Inter', sans-serif;       font-size: 1rem;       font-weight: 600;       letter-spacing: 1.5px;       text-transform: uppercase;       text-decoration: none;       color: #292724;       transition: color 0.25s ease;     }      .site-nav a\:hover {       color: #b59b82;     }      /\* MAIN CONTENT \*/     .container {       max-width: 850px;       margin: 0 auto;       padding: 75px 20px 65px;       animation: fadeIn 1s ease;     }      /\* PLAYFUL CURVED TITLE \*/     .page-title {       font-family: 'Fredoka', sans-serif;       font-size: clamp(2.5rem, 6vw, 4rem);       font-weight: 500;       color: #b59b82;       text-align: center;       line-height: 1.25;       margin-bottom: 45px;       transform: rotate(-1deg);     }      .page-title span {       display: inline-block;       transition: transform 0.3s ease;     }      .page-title span\:nth-child(2) {       transform: translateY(8px) rotate(2deg);     }      .page-title span\:nth-child(3) {       transform: translateY(-5px) rotate(-2deg);     }      .page-title span\:nth-child(4) {       transform: translateY(6px) rotate(2deg);     }      /\* POEM CARD \*/     .poem-box {       position: relative;       padding: 55px 60px;       background: rgba(255, 255, 255, 0.72);       border: 1px solid rgba(181, 155, 130, 0.2);       border-radius: 24px;       box-shadow:         0 12px 35px rgba(70, 55, 40, 0.06),         0 2px 8px rgba(70, 55, 40, 0.025);       overflow: hidden;     }      .poem-box::before {       content: "";       position: absolute;       top: 0;       left: 0;       width: 100%;       height: 4px;       background: linear-gradient(         90deg,         #d9c6b3,         #b59b82,         #e8d9ca       );     }      .poem-box p {       font-family: 'Inter', sans-serif;       font-size: 1.05rem;       line-height: 2.1;       color: #49443f;       margin-bottom: 32px;       text-align: left;     }      .poem-box p\:last-child {       margin-bottom: 0;     }      /\* HIGHLIGHTED TEXT \*/     .highlight {       background: linear-gradient(         transparent 55%,         #eee2d5 55%       );       padding: 0 3px;       color: #665548;       font-weight: 500;     }      /\* DECORATIVE DIVIDER \*/     .divider {       display: flex;       align-items: center;       justify-content: center;       gap: 18px;       margin: 42px 0;       color: #b59b82;       font-size: 1.2rem;     }      .divider::before,     .divider::after {       content: "";       height: 1px;       flex: 1;       background: linear-gradient(         to right,         transparent,         #cbb8a5       );     }      .divider::after {       background: linear-gradient(         to left,         transparent,         #cbb8a5       );     }      /\* ENDING \*/     .ending {       padding: 25px 28px;       margin-top: 15px;       background: rgba(242, 235, 227, 0.65);       border-left: 3px solid #b59b82;       border-radius: 4px 14px 14px 4px;       color: #51483f;       font-family: 'Fredoka', sans-serif;       font-size: 1.15rem;       line-height: 1.9;     }      /\* BACK LINK \*/     .back-link {       display: inline-block;       margin-top: 35px;       color: #8e7762;       text-decoration: none;       font-weight: 600;       transition: 0.25s ease;     }      .back-link\:hover {       color: #51483f;       transform: translateX(-4px);     }      /\* FLOATING PARTICLES \*/     .particle {       position: fixed;       width: 5px;       height: 5px;       border-radius: 50%;       background: rgba(181, 155, 130, 0.35);       pointer-events: none;       z-index: -1;       animation: float 12s infinite ease-in-out;     }      @keyframes float {       0%, 100% {         transform: translateY(0) translateX(0);         opacity: 0.3;       }       50% {         transform: translateY(-35px) translateX(15px);         opacity: 0.7;       }     }      @keyframes fadeIn {       from {         opacity: 0;         transform: translateY(15px);       }       to {         opacity: 1;         transform: translateY(0);       }     }      /\* RESPONSIVE DESIGN \*/     @media (max-width: 768px) {       .site-header {         padding: 18px 22px;         flex-direction: column;         gap: 15px;       }        .site-logo {         font-size: 2rem;       }        .site-nav {         gap: 18px;         flex-wrap: wrap;         justify-content: center;       }        .site-nav a {         font-size: 0.75rem;       }        .container {         padding: 55px 16px;       }        .poem-box {         padding: 35px 25px;       }        .poem-box p {         font-size: 0.98rem;         line-height: 2;       }        .page-title {         margin-bottom: 35px;       }     }      @media (max-width: 420px) {       .site-nav {         gap: 12px;       }        .site-nav a {         font-size: 0.68rem;         letter-spacing: 1px;       }        .poem-box {         padding: 30px 20px;       }     }      @media (prefers-reduced-motion: reduce) {       \*,       \*::before,       \*::after {         animation-duration: 0.01ms !important;         transition-duration: 0.01ms !important;       }     }   \</style>
+        .site-header {
+            position: sticky;
+            top: 12px;
+            z-index: 1000;
+            width: calc(100% - 32px);
+            margin: 12px auto 0;
+            padding: 24px 48px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 22px;
+            box-shadow: 0 8px 30px rgba(50, 40, 30, 0.07);
+        }
 
-\</head>
+        .site-logo {
+            font-family: 'Times New Roman', serif;
+            font-size: 2.6rem;
+            letter-spacing: 2px;
+            color: #211e1c;
+            text-decoration: none;
+        }
 
-\<body>
+        .site-nav {
+            display: flex;
+            align-items: center;
+            gap: 42px;
+        }
 
-&#x20; \<!-- HASINOVA HEADER -->
+        .site-nav a {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #292724;
+            transition: color 0.25s ease;
+        }
 
-&#x20; \<header class="site-header">     \<a href="../index.html" class="site-logo">HASINOVA\</a>
+        .site-nav a:hover {
+            color: #b59b82;
+        }
 
-```
-<nav class="site-nav">
-  <a href="../index.html">Home</a>
-  <a href="../about.html">About</a>
-  <a href="../tech/techindex.html">Tech</a>
-  <a href="../poems/poemsindex.html">Poems</a>
-  <a href="../guides/guidesindex.html">Guides</a>
-</nav>
-```
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 75px 20px 65px;
+            animation: fadeIn 1s ease;
+        }
 
-&#x20; \</header>
+        .page-title {
+            font-family: 'Fredoka', sans-serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 500;
+            color: #b59b82;
+            text-align: center;
+            line-height: 1.25;
+            margin-bottom: 45px;
+            transform: rotate(-1deg);
+        }
 
-&#x20; \<!-- FLOATING BACKGROUND PARTICLES -->
+        .page-title span {
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
 
-&#x20; \<script>     for (let i = 0; i < 18; i++) {       const particle = document.createElement('div');       particle.className = 'particle';        particle.style.left = Math.random() \* 100 + 'vw';       particle.style.top = Math.random() \* 100 + 'vh';       particle.style.animationDelay = Math.random() \* 8 + 's';       particle.style.animationDuration = (8 + Math.random() \* 8) + 's';        document.body.appendChild(particle);     }   \</script>
+        .page-title span:nth-child(2) {
+            transform: translateY(8px) rotate(2deg);
+        }
 
-&#x20; \<!-- POEM CONTENT -->
+        .page-title span:nth-child(3) {
+            transform: translateY(-5px) rotate(-2deg);
+        }
 
-&#x20; \<main class="container">
+        .page-title span:nth-child(4) {
+            transform: translateY(6px) rotate(2deg);
+        }
 
-```
-<h1 class="page-title">
-  <span>Why</span>
-  <span>you</span>
-  <span>should</span>
-  <span>hehehe</span>
-  <span>more in life</span>
-</h1>
+        .poem-box {
+            position: relative;
+            padding: 55px 60px;
+            background: rgba(255, 255, 255, 0.72);
+            border: 1px solid rgba(181, 155, 130, 0.2);
+            border-radius: 24px;
+            box-shadow:
+                0 12px 35px rgba(70, 55, 40, 0.06),
+                0 2px 8px rgba(70, 55, 40, 0.025);
+            overflow: hidden;
+        }
 
-<article class="poem-box">
+        .poem-box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(
+                90deg,
+                #d9c6b3,
+                #b59b82,
+                #e8d9ca
+            );
+        }
 
-  <p>
-    You don’t always have to be composed, curated, or quietly impressive.
-    Sometimes life isn’t asking for your ‘best version’; it just wants you,
-    unfiltered … and a little unhinged :)
-  </p>
+        .poem-box p {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.05rem;
+            line-height: 2.1;
+            color: #49443f;
+            margin-bottom: 32px;
+            text-align: left;
+        }
 
-  <p>
-    We wear so many versions of ourselves like layers, like armor, like
-    performance reviews waiting to happen… but not every moment is an
-    audition. Some are just… pauses. Soft glitches in the system where
-    you’re allowed to drop everything.. the act, the expectations, the
-    need to make sense…
-  </p>
+        .poem-box p:last-child {
+            margin-bottom: 0;
+        }
 
-  <div class="divider">✧</div>
+        .highlight {
+            background: linear-gradient(
+                transparent 55%,
+                #eee2d5 55%
+            );
+            padding: 0 3px;
+            color: #665548;
+            font-weight: 500;
+        }
 
-  <p>
-    Because weirdly enough, it’s never the big, polished highlights that
-    stay. It’s the <span class="highlight">messy laughter that makes no
-    sense later</span>. It’s the random joy that had no reason to exist.
-    It’s the tiny moments that slip through all your defenses and remind
-    you that you’re not here to perform life, you’re here to feel it.
-  </p>
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 18px;
+            margin: 42px 0;
+            color: #b59b82;
+            font-size: 1.2rem;
+        }
 
-  <div class="divider">✧</div>
+        .divider::before,
+        .divider::after {
+            content: "";
+            height: 1px;
+            flex: 1;
+            background: linear-gradient(
+                to right,
+                transparent,
+                #cbb8a5
+            );
+        }
 
-  <p class="ending">
-    So yeah, maybe take life a little less seriously… not because it
-    doesn’t matter, but because you do… beyond the roles, beyond the
-    mask, beyond whatever you think you’re supposed to be.
-  </p>
+        .divider::after {
+            background: linear-gradient(
+                to left,
+                transparent,
+                #cbb8a5
+            );
+        }
 
-</article>
+        .ending {
+            padding: 25px 28px;
+            margin-top: 15px;
+            background: rgba(242, 235, 227, 0.65);
+            border-left: 3px solid #b59b82;
+            border-radius: 4px 14px 14px 4px;
+            color: #51483f;
+            font-family: 'Fredoka', sans-serif;
+            font-size: 1.15rem;
+            line-height: 1.9;
+        }
 
-<a href="poemsindex.html" class="back-link">
-  &larr; Back to Poems
-</a>
-```
+        .back-link {
+            display: inline-block;
+            margin-top: 35px;
+            color: #8e7762;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.25s ease;
+        }
 
-&#x20; \</main>
+        .back-link:hover {
+            color: #51483f;
+            transform: translateX(-4px);
+        }
 
-\</body>
-\</html>
+        .particle {
+            position: fixed;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: rgba(181, 155, 130, 0.35);
+            pointer-events: none;
+            z-index: -1;
+            animation: float 12s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) translateX(0);
+                opacity: 0.3;
+            }
+
+            50% {
+                transform: translateY(-35px) translateX(15px);
+                opacity: 0.7;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .site-header {
+                padding: 18px 22px;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .site-logo {
+                font-size: 2rem;
+            }
+
+            .site-nav {
+                gap: 18px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .site-nav a {
+                font-size: 0.75rem;
+            }
+
+            .container {
+                padding: 55px 16px;
+            }
+
+            .poem-box {
+                padding: 35px 25px;
+            }
+
+            .poem-box p {
+                font-size: 0.98rem;
+                line-height: 2;
+            }
+
+            .page-title {
+                margin-bottom: 35px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .site-nav {
+                gap: 12px;
+            }
+
+            .site-nav a {
+                font-size: 0.68rem;
+                letter-spacing: 1px;
+            }
+
+            .poem-box {
+                padding: 30px 20px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="../index.html" class="site-logo">HASINOVA</a>
+
+        <nav class="site-nav">
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="../tech/techindex.html">Tech</a>
+            <a href="../poems/poemsindex.html">Poems</a>
+            <a href="../guides/guidesindex.html">Guides</a>
+        </nav>
+    </header>
+
+    <script>
+        for (let i = 0; i < 18; i++) {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+
+            particle.style.left = Math.random() * 100 + 'vw';
+            particle.style.top = Math.random() * 100 + 'vh';
+            particle.style.animationDelay = Math.random() * 8 + 's';
+            particle.style.animationDuration = (8 + Math.random() * 8) + 's';
+
+            document.body.appendChild(particle);
+        }
+    </script>
+
+    <main class="container">
+        <h1 class="page-title">
+            <span>Why</span>
+            <span>you</span>
+            <span>should</span>
+            <span>hehehe</span>
+            <span>more in life</span>
+        </h1>
+
+        <article class="poem-box">
+            <p>
+                You don’t always have to be composed, curated, or quietly impressive.
+                Sometimes life isn’t asking for your ‘best version’; it just wants you,
+                unfiltered … and a little unhinged :)
+            </p>
+
+            <p>
+                We wear so many versions of ourselves like layers, like armor, like
+                performance reviews waiting to happen… but not every moment is an
+                audition. Some are just… pauses. Soft glitches in the system where
+                you’re allowed to drop everything.. the act, the expectations, the
+                need to make sense…
+            </p>
+
+            <div class="divider">✧</div>
+
+            <p>
+                Because weirdly enough, it’s never the big, polished highlights that
+                stay. It’s the <span class="highlight">messy laughter that makes no
+                sense later</span>. It’s the random joy that had no reason to exist.
+                It’s the tiny moments that slip through all your defenses and remind
+                you that you’re not here to perform life, you’re here to feel it.
+            </p>
+
+            <div class="divider">✧</div>
+
+            <p class="ending">
+                So yeah, maybe take life a little less seriously… not because it
+                doesn’t matter, but because you do… beyond the roles, beyond the
+                mask, beyond whatever you think you’re supposed to be.
+            </p>
+        </article>
+
+        <a href="poemsindex.html" class="back-link">
+            &larr; Back to Poems
+        </a>
+    </main>
+</body>
+</html>
