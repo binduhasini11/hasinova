@@ -3,391 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Why You Should Hehehe More in Life | Hasinova</title>
-
+  <title>What My First Project Taught Me | Hasinova</title>
   <link rel="stylesheet" href="../assets/css/style.css">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-
   <style>
-
     body {
-      font-family: 'Inter', sans-serif;
-      color: #333;
-      background-color: #f8f3ee;
-      background-image:
-        linear-gradient(rgba(181, 155, 130, 0.045) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(181, 155, 130, 0.045) 1px, transparent 1px);
-      background-size: 28px 28px;
-      overflow-x: hidden;
-    }
-
-   
-    .site-header {
-      position: sticky;
-      top: 12px;
-      z-index: 1000;
-      width: calc(100% - 32px);
-      margin: 12px auto 0;
-      padding: 24px 48px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: rgba(255, 255, 255, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-radius: 22px;
-      box-shadow: 0 8px 30px rgba(50, 40, 30, 0.07);
-    }
-
-    .site-logo {
-      font-family: 'Times New Roman', serif;
-      font-size: 2.6rem;
-      letter-spacing: 2px;
-      color: #211e1c;
-      text-decoration: none;
-    }
-
-    .site-nav {
-      display: flex;
-      align-items: center;
-      gap: 42px;
-    }
-
-    .site-nav a {
-      font-family: 'Inter', sans-serif;
-      font-size: 1rem;
-      font-weight: 600;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      text-decoration: none;
-      color: #292724;
-      transition: color 0.25s ease;
-    }
-
-    .site-nav a:hover {
-      color: #b59b82;
-    }
-
-    .container {
-      max-width: 850px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      max-width: 800px;
       margin: 0 auto;
-      padding: 75px 20px 65px;
-      animation: fadeIn 1s ease;
+      padding: 20px;
+      color: #333;
     }
 
-    .page-title {
-      font-family: 'Fredoka', sans-serif;
-      font-size: clamp(2.5rem, 6vw, 4rem);
-      font-weight: 500;
-      color: #b59b82;
+    header {
       text-align: center;
-      line-height: 1.25;
-      margin-bottom: 45px;
-      transform: rotate(-1deg);
+      margin-bottom: 40px;
     }
 
-    .page-title span {
-      display: inline-block;
-      transition: transform 0.3s ease;
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2em;
     }
 
-    .page-title span:nth-child(2) {
-      transform: translateY(8px) rotate(2deg);
-    }
-
-    .page-title span:nth-child(3) {
-      transform: translateY(-5px) rotate(-2deg);
-    }
-
-    .page-title span:nth-child(4) {
-      transform: translateY(6px) rotate(2deg);
-    }
-
-    .poem-box {
-      position: relative;
-      padding: 55px 60px;
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px solid rgba(181, 155, 130, 0.2);
-      border-radius: 24px;
-      box-shadow:
-        0 12px 35px rgba(70, 55, 40, 0.06),
-        0 2px 8px rgba(70, 55, 40, 0.025);
-      overflow: hidden;
-    }
-
-    .poem-box::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 4px;
-      background: linear-gradient(
-        90deg,
-        #d9c6b3,
-        #b59b82,
-        #e8d9ca
-      );
-    }
-
-    .poem-box p {
-      font-family: 'Inter', sans-serif;
-      font-size: 1.05rem;
-      line-height: 2.1;
-      color: #49443f;
-      margin-bottom: 32px;
-      text-align: left;
-    }
-
-    .poem-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    .highlight {
-      background: linear-gradient(
-        transparent 55%,
-        #eee2d5 55%
-      );
-      padding: 0 3px;
-      color: #665548;
-      font-weight: 500;
-    }
-
-    .divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 18px;
-      margin: 42px 0;
-      color: #b59b82;
-      font-size: 1.2rem;
-    }
-
-    .divider::before,
-    .divider::after {
-      content: "";
-      height: 1px;
-      flex: 1;
-      background: linear-gradient(
-        to right,
-        transparent,
-        #cbb8a5
-      );
-    }
-
-    .divider::after {
-      background: linear-gradient(
-        to left,
-        transparent,
-        #cbb8a5
-      );
-    }
-
-    .ending {
-      padding: 25px 28px;
-      margin-top: 15px;
-      background: rgba(242, 235, 227, 0.65);
-      border-left: 3px solid #b59b82;
-      border-radius: 4px 14px 14px 4px;
-      color: #51483f;
-      font-family: 'Fredoka', sans-serif;
-      font-size: 1.15rem;
-      line-height: 1.9;
-    }
-
-    .back-link {
-      display: inline-block;
-      margin-top: 35px;
-      color: #8e7762;
+    nav a {
+      margin: 0 12px;
       text-decoration: none;
+      color: #3d4b40;
       font-weight: 600;
-      transition: 0.25s ease;
     }
 
-    .back-link:hover {
-      color: #51483f;
-      transform: translateX(-4px);
+    nav a:hover {
+      text-decoration: underline;
     }
 
-    .particle {
-      position: fixed;
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: rgba(181, 155, 130, 0.35);
-      pointer-events: none;
-      z-index: -1;
-      animation: float 12s infinite ease-in-out;
+    .post-meta {
+      color: #777;
+      font-size: 0.9em;
+      margin-bottom: 20px;
     }
 
-    @keyframes float {
-      0%, 100% {
-        transform: translateY(0) translateX(0);
-        opacity: 0.3;
-      }
-      50% {
-        transform: translateY(-35px) translateX(15px);
-        opacity: 0.7;
-      }
+    img.post-image {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
     }
 
-    @keyframes fadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(15px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+    p {
+      margin-bottom: 16px;
     }
 
-    @media (max-width: 768px) {
-      .site-header {
-        padding: 18px 22px;
-        flex-direction: column;
-        gap: 15px;
-      }
-
-      .site-logo {
-        font-size: 2rem;
-      }
-
-      .site-nav {
-        gap: 18px;
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-
-      .site-nav a {
-        font-size: 0.75rem;
-      }
-
-      .container {
-        padding: 55px 16px;
-      }
-
-      .poem-box {
-        padding: 35px 25px;
-      }
-
-      .poem-box p {
-        font-size: 0.98rem;
-        line-height: 2;
-      }
-
-      .page-title {
-        margin-bottom: 35px;
-      }
+    ul {
+      margin-left: 20px;
+      margin-bottom: 16px;
     }
 
-    @media (max-width: 420px) {
-      .site-nav {
-        gap: 12px;
-      }
-
-      .site-nav a {
-        font-size: 0.68rem;
-        letter-spacing: 1px;
-      }
-
-      .poem-box {
-        padding: 30px 20px;
-      }
+    a.back-link {
+      display: inline-block;
+      margin-top: 40px;
+      text-decoration: none;
+      color: #007BFF;
+      font-weight: bold;
     }
 
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-      }
+    a.back-link:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
-
 <body>
 
-  <header class="site-header">
-    <a href="../index.html" class="site-logo">HASINOVA</a>
+<header>
+  <h1>What My First Project Taught Me</h1>
+  <p class="post-meta">Published on 2025-11-12 | Category: Tech</p>
+  <img src="../assets/images/projectheader.jpg" alt="First Project" class="post-image">
+  <nav>
+    <a href="../index.html">Home</a>
+    <a href="techindex.html">Tech</a>
+    <a href="../poems/poemsindex.html">Poems</a>
+    <a href="../about.html">About</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
 
-    <nav class="site-nav">
-      <a href="../index.html">Home</a>
-      <a href="../about.html">About</a>
-      <a href="../tech/techindex.html">Tech</a>
-      <a href="../poems/poemsindex.html">Poems</a>
-      <a href="../guides/guidesindex.html">Guides</a>
-    </nav>
-  </header>
+<article>
+  <p>My first “group” project turned out to be more of a solo adventure than I expected.
+  <p>The project was a <strong>Python-based student task manager</strong> that I built with <strong>HTML and CSS for the front-end</strong>. The goal was to create a system where tasks could be added, marked as complete, and displayed in an organized way, all while keeping it user-friendly and visually clean. Working on it by myself gave me a first-hand experience of what it feels like to own a project from start to finish. I have so much respect for front-end developers now 🙏 🙇‍♀️</p>
 
-  <script>
-    for (let i = 0; i < 18; i++) {
-      const particle = document.createElement('div');
-      particle.className = 'particle';
+  <p>Some challenges I lowkey faced were:</p>
+  <ul>
+    <li><strong>Integrating Python logic with HTML front-end:</strong> Initially, connecting the backend data to a web interface felt confusing. I had to learn how to pass data dynamically and update the interface seamlessly.</li>
+    <li><strong>Handling task data:</strong> Managing the creation, updating, and deletion of tasks without breaking the application required careful planning of functions and error handling.</li>
+    <li><strong>Styling and layout:</strong> Making the interface clean and intuitive was harder than I expected. I spent time experimenting with CSS layouts and design to make it easy to read and use.</li>
+    <li><strong>Debugging:</strong> There were moments when nothing seemed to work, buttons wouldn’t trigger functions, or tasks disappeared unexpectedly. Tackling these issues taught me patience and systematic debugging techniques.</li>
+  </ul>
 
-      particle.style.left = Math.random() * 100 + 'vw';
-      particle.style.top = Math.random() * 100 + 'vh';
-      particle.style.animationDelay = Math.random() * 8 + 's';
-      particle.style.animationDuration = (8 + Math.random() * 8) + 's';
+  <p>And oh yes it was a LOT MORE work than i thought it would be! but through these challenges, I learned a lot about <strong>time management, problem-solving, and perseverance</strong>. Every error became a mini puzzle to solve, and figuring it out myself gave a real sense of accomplishment. I also realized the importance of planning ahead — even small projects benefit from thinking about structure and workflow before writing code.</p>
 
-      document.body.appendChild(particle);
-    }
-  </script>
+  <p>By the end of the project, I had a fully functional task manager and a lot more confidence in my abilities. It taught me that even when a project doesn’t go as planned or support isn’t available, you can still learn, grow, and create something meaningful. It was exhausting, eye-opening, and incredibly rewarding, a reminder that every challenge is an opportunity to stretch your skills and discover what you’re capable o folks!.</p>
 
-  <main class="container">
-
-    <h1 class="page-title">
-      <span>Why</span>
-      <span>you</span>
-      <span>should</span>
-      <span>hehehe</span>
-      <span>more in life</span>
-    </h1>
-
-    <article class="poem-box">
-
-      <p>
-        You don’t always have to be composed, curated, or quietly impressive.
-        Sometimes life isn’t asking for your ‘best version’; it just wants you,
-        unfiltered … and a little unhinged :)
-      </p>
-
-      <p>
-        We wear so many versions of ourselves like layers, like armor, like
-        performance reviews waiting to happen… but not every moment is an
-        audition. Some are just… pauses. Soft glitches in the system where
-        you’re allowed to drop everything.. the act, the expectations, the
-        need to make sense…
-      </p>
-
-      <div class="divider">✧</div>
-
-      <p>
-        Because weirdly enough, it’s never the big, polished highlights that
-        stay. It’s the <span class="highlight">messy laughter that makes no
-        sense later</span>. It’s the random joy that had no reason to exist.
-        It’s the tiny moments that slip through all your defenses and remind
-        you that you’re not here to perform life, you’re here to feel it.
-      </p>
-
-      <div class="divider">✧</div>
-
-      <p class="ending">
-        So yeah, maybe take life a little less seriously… not because it
-        doesn’t matter, but because you do… beyond the roles, beyond the
-        mask, beyond whatever you think you’re supposed to be.
-      </p>
-
-    </article>
-
-    <a href="poemsindex.html" class="back-link">
-      &larr; Back to Poems
-    </a>
-  </main>
+  <a href="techindex.html" class="back-link">&larr; Back to Tech Posts</a>
+</article>
 
 </body>
 </html>
+
+give updated code..and no image here
